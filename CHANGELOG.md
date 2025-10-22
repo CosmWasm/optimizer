@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.17.1] - 2025-10-22
+
+- Bump Rust to 1.90.0. ([#168])
+- Bump binaryen to 124. ([#168])
+
+[#168]: https://github.com/CosmWasm/optimizer/pull/168
+
 ## [0.17.0] - 2025-06-26
 
 - Bump Rust to 1.86.0. ([#168])
@@ -293,7 +300,8 @@ sources and should not be used. 0.7.0, 0.7.1 and 0.7.3 unaffected.
 - Bump emscripten to 1.39.8-fastcomp
 - Bump Rust to 1.41.0
 
-[unreleased]: https://github.com/CosmWasm/rust-optimizer/compare/v0.17.0...HEAD
+[unreleased]: https://github.com/CosmWasm/rust-optimizer/compare/v0.17.1...HEAD
+[0.17.1]: https://github.com/CosmWasm/rust-optimizer/compare/v0.17.0...v0.17.1
 [0.17.0]: https://github.com/CosmWasm/rust-optimizer/compare/v0.16.1...v0.17.0
 [0.16.1]: https://github.com/CosmWasm/rust-optimizer/compare/v0.16.0...v0.16.1
 [0.16.0]: https://github.com/CosmWasm/rust-optimizer/compare/v0.15.1...v0.16.0
